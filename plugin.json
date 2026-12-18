@@ -1,0 +1,17 @@
+{
+  "name": "reb-industrial-land-factory-lease",
+  "displayName": "Thẩm định và đàm phán thuê đất Khu công nghiệp và nhà xưởng xây sẵn",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/reb-industrial-land-factory-lease",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Thẩm định và đàm phán thuê đất Khu công nghiệp và nhà xưởng xây sẵn - Thẩm định pháp lý, hạ tầng kỹ thuật và đàm phán hợp đồng thuê lại đất Khu công nghiệp | AI Skill BĐS & Đấu thầu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill reb-industrial-land-factory-lease cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho reb-industrial-land-factory-lease"
+  ]
+}
